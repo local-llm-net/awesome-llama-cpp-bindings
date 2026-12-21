@@ -65,6 +65,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Python
 
 - [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp with a high-level API and an optional OpenAI-compatible web server.
+- [xllamacpp](https://github.com/xorbitsai/xllamacpp) - Python bindings for llama.cpp with an embedded OpenAI-compatible server and continuous batching.
 
 ## Ruby
 
